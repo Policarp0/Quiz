@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             Shell.NavBarIsVisible="False"
+             Background="LightGreen"
+             x:Class="quiz.MainPage">
+    
+    <ContentPage.Behaviors>
+        <toolkit:StatusBarBehavior StatusBarColor="Black" StatusBarStyle="LightContent"/>
+    </ContentPage.Behaviors>
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25"
+            VerticalOptions="Center">
+            
+
+            <Image
+                Source="questionbaloon.png"
+                HorizontalOptions="Center"
+                HeightRequest="185"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="Teste seus conhecimentos nesse quiz."
+                HorizontalTextAlignment="Center"
+                VerticalTextAlignment="Center"
+                Style="{StaticResource Headline}" />
+
+            <Button
+                x:Name="BtnStart"
+                Text="Iniciar Agora" 
+                FontSize="23"
+                FontAttributes="Bold"
+                TextColor="Aqua"
+                CornerRadius="20"
+                Clicked="BtnStart_Clicked"
+                HorizontalOptions="Fill" />
+            
+            <Label
+                Text="Policarpo 2025 @ Todos os direitos reservados."
+                VerticalTextAlignment="End"
+                FontAttributes="Italic"
+                FontSize="Small"
+                Style="{StaticResource SubHeadline}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

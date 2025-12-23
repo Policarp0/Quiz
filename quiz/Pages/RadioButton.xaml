@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="quiz.Pages.RadioButton"
+             Title="RadioButton">
+    <VerticalStackLayout>
+        <Label 
+            Text="RadioButton"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+        <RadioButton
+            Content="Opção 01"/>
+        <RadioButton
+            Content="Opção 02"/>
+        <RadioButton
+            Content="Opção 03"/>
+        <RadioButton
+            Content="Opção 04"/>
+
+
+    </VerticalStackLayout>
+</ContentPage>
